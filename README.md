@@ -45,5 +45,3 @@ Users can speak or type tasks, manage reminders and listen to a morning briefing
 Tasks are currently saved in the same browser and are not synchronised across devices. Speech recognition depends on browser support and network availability.
 
 ---
-
-**Built for the Wispr Flow × Scaler Hackathon.**
