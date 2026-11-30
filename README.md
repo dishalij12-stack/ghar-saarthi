@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # GHAR SAARTHI
 
 **A voice-first family task manager for everyday household reminders.**
