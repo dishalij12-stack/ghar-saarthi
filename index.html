@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!doctype html>
 <html lang="en">
 <head>
@@ -73,3 +74,405 @@
   <script src="script.js?v=4"></script>
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GHAR SAARTHI | Family Assistant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f7f1;
+            color: #24352b;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #174b37;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #b9e77b;
+        }
+
+        .tagline {
+            color: #d8e8dd;
+            font-size: 13px;
+            margin-top: 4px;
+        }
+
+        header select {
+            width: auto;
+            min-width: 140px;
+            margin: 0;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .welcome {
+            margin-bottom: 28px;
+        }
+
+        .welcome h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .welcome p {
+            color: #6d7d72;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 24px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(30, 60, 40, 0.06);
+            min-width: 0;
+        }
+
+        .card h2 {
+            font-size: 19px;
+            margin-bottom: 17px;
+        }
+
+        .voice-card {
+            background: #e7f3df;
+            text-align: center;
+        }
+
+        .voice-card p {
+            line-height: 1.5;
+        }
+
+        .mic-button {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            border: none;
+            background: #174b37;
+            color: white;
+            font-size: 35px;
+            cursor: pointer;
+            margin: 18px auto;
+            display: block;
+            transition: 0.2s;
+        }
+
+        .mic-button:hover {
+            transform: scale(1.06);
+            background: #236548;
+        }
+
+        .mic-button:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+        }
+
+        #voiceStatus {
+            font-size: 14px;
+            color: #526b59;
+            min-height: 42px;
+            overflow-wrap: anywhere;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #dce5da;
+            border-radius: 9px;
+            font-size: 15px;
+            margin-bottom: 12px;
+            background: white;
+            color: #24352b;
+        }
+
+        button {
+            border: none;
+            border-radius: 9px;
+            padding: 11px 17px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible {
+            outline: 3px solid #e4a94d;
+            outline-offset: 3px;
+        }
+
+        .primary-button {
+            background: #174b37;
+            color: white;
+            width: 100%;
+        }
+
+        .primary-button:hover {
+            background: #236548;
+        }
+
+        .briefing-button {
+            background: #e9b65d;
+            color: #263525;
+            width: 100%;
+            margin-top: 12px;
+        }
+
+        .briefing-button:hover {
+            background: #dca344;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .stat-box {
+            padding: 17px;
+            border-radius: 12px;
+            background: #f0f6ed;
+            text-align: center;
+        }
+
+        .stat-box strong {
+            display: block;
+            font-size: 28px;
+            color: #174b37;
+            margin-bottom: 4px;
+        }
+
+        .stat-box span {
+            font-size: 13px;
+            color: #68796c;
+        }
+
+        .task-item {
+            background: #f6f8f4;
+            padding: 14px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .task-item strong {
+            overflow-wrap: anywhere;
+            flex: 1;
+        }
+
+        .task-item.completed strong {
+            text-decoration: line-through;
+            color: #849087;
+        }
+
+        .task-actions {
+            display: flex;
+            gap: 7px;
+        }
+
+        .task-actions button {
+            background: #dcebd5;
+            color: #174b37;
+        }
+
+        .task-actions .delete-button {
+            background: #f8dfdc;
+            color: #a53c32;
+        }
+
+        .empty-message {
+            color: #829084;
+            font-size: 14px;
+            padding: 12px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #819084;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .welcome h1 {
+                font-size: 25px;
+            }
+
+            main {
+                padding: 25px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <div class="logo">GHAR <span>SAARTHI</span></div>
+            <div class="tagline" data-i18n="tagline">
+                Your family's voice-first household assistant
+            </div>
+        </div>
+
+        <select id="language" aria-label="Select language">
+            <option value="en-IN">English</option>
+            <option value="hi-IN">हिन्दी</option>
+            <option value="mr-IN">मराठी</option>
+        </select>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h1 id="greeting">Welcome to GHAR SAARTHI!</h1>
+            <p id="subtitle">
+                One family. One organised home. Everything remembered.
+            </p>
+        </section>
+
+        <div class="dashboard">
+
+            <!-- VOICE INPUT -->
+            <section class="card voice-card">
+                <h2 data-i18n="voiceTitle">🎙️ Speak Your Task</h2>
+
+                <p data-i18n="voiceDescription">
+                    Simply speak and let GHAR SAARTHI organise your tasks.
+                </p>
+
+                <button
+                    id="micButton"
+                    class="mic-button"
+                    type="button"
+                    aria-label="Start voice input"
+                >🎙️</button>
+
+                <p id="voiceStatus" aria-live="polite">
+                    Tap the microphone to start speaking.
+                </p>
+            </section>
+
+            <!-- ADD TASK -->
+            <section class="card">
+                <h2 data-i18n="taskTitle">
+                    📝 Add a Household Task
+                </h2>
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Example: Pay electricity bill"
+                    aria-label="Enter a household task"
+                >
+
+                <button
+                    id="addTaskButton"
+                    class="primary-button"
+                    type="button"
+                    data-i18n="addButton"
+                >+ Add Task</button>
+            </section>
+
+            <!-- OVERVIEW -->
+            <section class="card">
+                <h2 data-i18n="overview">📊 Household Overview</h2>
+
+                <div class="stats">
+                    <div class="stat-box">
+                        <strong id="pendingCount">0</strong>
+                        <span data-i18n="pending">Pending Tasks</span>
+                    </div>
+
+                    <div class="stat-box">
+                        <strong id="completedCount">0</strong>
+                        <span data-i18n="completed">Completed Tasks</span>
+                    </div>
+                </div>
+
+                <h2 data-i18n="briefing">☀️ Morning Briefing</h2>
+
+                <p data-i18n="briefingDescription">
+                    Listen to your family's daily task summary.
+                </p>
+
+                <button
+                    id="briefingButton"
+                    class="briefing-button"
+                    type="button"
+                    data-i18n="briefingButton"
+                >▶ Play Morning Briefing</button>
+            </section>
+
+            <!-- TASK LIST -->
+            <section class="card">
+                <h2 data-i18n="taskList">🏡 Family Task List</h2>
+
+                <div id="taskList" aria-live="polite">
+                    <p class="empty-message">
+                        No tasks yet. Add your first family task!
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer data-i18n="footer">
+        Made for Indian families | GHAR SAARTHI
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+>>>>>>> 5dabf612c81d97289b62b26230cfbaf744cc3284
