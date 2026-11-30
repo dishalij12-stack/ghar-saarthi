@@ -1,97 +1,185 @@
 
-# GHAR SAARTHI
-
-**A voice-first family task manager for everyday household reminders.**
-
-GHAR SAARTHI helps a household turn spoken or typed reminders into an organised family list. Add a due date and the person responsible, check off completed work, and play a spoken morning briefing in English, Hindi, or Marathi.
-
-## Run with Docker
-
-From the project folder, run:
-
-```sh
-docker compose up
-```
-
-Then open [http://localhost:3000](http://localhost:3000). Stop the app with `Ctrl+C`; use `docker compose down` to stop and remove the container.
-
-## Try the demo
-
-1. Select English, हिन्दी, or मराठी.
-2. Choose **Load demo** to add example family tasks, or add your own.
-3. Set a due date and choose who will do each task.
-4. Select the microphone, say a reminder, then review the task, date, and person before adding it.
-5. Play the morning briefing to hear today’s and overdue reminders.
-
-For voice input, use a browser that supports the Web Speech API and allow microphone access. Voice recognition depends on browser support and its speech service; typed entry remains available. The app does not use AI or third-party API keys.
-
-## Data and scope
-
-Tasks are stored in the browser’s local storage on the current device. They are not synced with other family members or devices. Do not use this demo as a secure backup for important information.
-
-Relative voice dates currently recognise common phrases for today, tomorrow, the day after tomorrow, and next week in English, Hindi, Marathi, and common Romanized Hindi/Marathi (such as “kal”, “aaj”, and “udya”). Check the confirmation dialog before adding; you can edit the task, date, and assignee in the form.
-
-## Run without Docker
-
-You can also serve the static files with Python:
-
-```sh
-python -m http.server 5500
-```
-
-Open [http://localhost:5500](http://localhost:5500).
-
-## Project files
-
-- `index.html` — responsive interface and styles
-- `script.js` — voice input, task management, translations, local storage, and spoken briefing
-- `Dockerfile` and `docker-compose.yml` — container build and port mapping
-=======
 # 🏡 GHAR SAARTHI
 ### Your Family's Voice-First Household Assistant
 
-GHAR SAARTHI helps Indian families organise everyday household responsibilities through voice.
+**Making everyday household management smarter, simpler, and easier through voice.**
 
-## 💡 The Problem
-Household tasks such as paying bills, buying groceries and remembering appointments are often shared through conversations and can easily be forgotten.
-
-## 💚 Our Solution
-GHAR SAARTHI converts spoken household reminders into organised tasks and provides a spoken daily briefing.
-
-### 🌐 Live Demo
-
-**[Click here to open GHAR SAARTHI](https://dishalij12-stack.github.io/ghar-saarthi/)**
-
-Try the live voice-first household assistant!
-
-## About
-GHAR SAARTHI is a voice-first household task manager designed to help Indian families organise daily household responsibilities easily.
-
-Users can speak or type tasks, manage reminders and listen to a morning briefing.
-
-## Features
-- 🎙️ Voice-based task entry
-- 🌍 English, Hindi and Marathi support
-- 📝 Add, complete and delete tasks
-- 🔊 Morning voice briefing
-- 💾 Automatic saving in the browser
-- 📱 Mobile-friendly interface
-
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
-- Web Speech API
-- LocalStorage
-
-## Run Locally
-1. Download or clone this repository.
-2. Open the folder in VS Code.
-3. Run `python -m http.server 5500` in the terminal.
-4. Open `http://localhost:5500` in your browser.
-
-## Note
-Tasks are currently saved in the same browser and are not synchronised across devices. Speech recognition depends on browser support and network availability.
+🌐 **Live Demo:** [GHAR SAARTHI – Try Now](https://dishalij12-stack.github.io/ghar-saarthi/)
 
 ---
+
+## 💡 About the Project
+
+GHAR SAARTHI is a voice-first family task manager designed to help Indian families organise and manage their everyday household responsibilities.
+
+From paying bills and buying groceries to remembering appointments and daily chores, household tasks are often shared through conversations and can easily be forgotten.
+
+GHAR SAARTHI provides a simple solution by converting spoken or typed reminders into organised family tasks, helping households stay coordinated and organised.
+
+## 🎯 Problem Statement
+
+Managing household responsibilities can become challenging when multiple family members share everyday tasks.
+
+- Important household reminders can be forgotten.
+- Responsibilities are often not clearly assigned.
+- Keeping track of daily chores can be difficult.
+- Language barriers can make digital tools less accessible.
+
+## 💚 Our Solution
+
+GHAR SAARTHI makes household task management easier through voice-based interaction.
+
+Users can speak or type reminders, assign tasks to family members, set due dates, track completed activities, and listen to a spoken morning briefing in their preferred language.
+
+## ✨ Key Features
+
+- 🎙️ **Voice-Based Task Entry** – Add household reminders using your voice.
+- 🌍 **Multilingual Support** – Available in English, हिन्दी, and मराठी.
+- 📝 **Task Management** – Add, complete, and delete household tasks.
+- 📅 **Due Date Management** – Organise tasks with reminders and due dates.
+- 👨‍👩‍👧‍👦 **Family Task Assignment** – Assign responsibilities to different family members.
+- 🔊 **Morning Voice Briefing** – Listen to today's and overdue tasks.
+- 💾 **Automatic Data Saving** – Tasks are saved using browser LocalStorage.
+- 📱 **Responsive Interface** – Designed to work on desktop and mobile screens.
+
+## 🌐 Live Demo
+
+Try the application here:
+
+👉 [**Launch GHAR SAARTHI**](https://dishalij12-stack.github.io/ghar-saarthi/)
+
+Select your preferred language, load the demo tasks, or start adding your own household reminders!
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Application functionality |
+| Web Speech API | Voice recognition and spoken briefing |
+| LocalStorage | Saving tasks in the browser |
+
+## 🚀 Getting Started
+
+Follow these steps to run GHAR SAARTHI on your local machine.
+
+### Prerequisites
+
+- A computer with Windows, macOS, or Linux.
+- Python installed (for running without Docker).
+- A modern web browser such as Google Chrome or Microsoft Edge.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/dishalij12-stack/ghar-saarthi.git
+```
+
+Alternatively, download the repository as a ZIP file from GitHub and extract it.
+
+### 2. Open the Project
+
+Open the extracted `ghar-saarthi` folder in Visual Studio Code.
+
+### 3. Run Without Docker
+
+Open the VS Code terminal and execute:
+
+```bash
+python -m http.server 5500
+```
+
+Alternatively, on Windows:
+
+```bash
+py -m http.server 5500
+```
+
+### 4. Open in Your Browser
+
+Visit:
+
+```text
+http://localhost:5500
+```
+
+GHAR SAARTHI should now be running locally!
+
+## 🐳 Run with Docker
+
+If Docker is installed, you can also run the application using Docker Compose.
+
+From the project directory, execute:
+
+```bash
+docker compose up
+```
+
+Open the application at:
+
+```text
+http://localhost:3000
+```
+
+To stop the application, press `Ctrl + C`.
+
+To stop and remove the container, run:
+
+```bash
+docker compose down
+```
+
+## 🎤 How to Use GHAR SAARTHI
+
+1. Open the application.
+2. Select English, हिन्दी, or मराठी.
+3. Choose **Load demo** to explore example household tasks, or add your own.
+4. Enter a household reminder using voice or text.
+5. Set the due date and assign the responsible family member.
+6. Review the task details before adding the task.
+7. Mark tasks as completed when finished.
+8. Play the morning briefing to hear today's and overdue reminders.
+
+## 📌 Important Notes
+
+- Voice input requires browser support for the Web Speech API and microphone permission.
+- Speech recognition availability depends on browser support and its speech service.
+- Typed task entry is available as an alternative to voice input.
+- Common relative date phrases such as today, tomorrow, and next week are supported in English, Hindi, Marathi, and common Romanized Hindi/Marathi.
+- Tasks are stored in the browser's LocalStorage on the current device.
+- Tasks are not synchronised across different devices or family members.
+- The application does not require AI services or third-party API keys.
+
+**Note:** This project is a demonstration application and should not be used as a secure backup for important information.
+
+## 📂 Project Structure
+
+```text
+ghar-saarthi/
+│
+├── index.html          # Main application interface and styles
+├── script.js           # Application logic and functionality
+├── Dockerfile          # Docker configuration
+├── docker-compose.yml  # Docker Compose configuration
+└── README.md           # Project documentation
+```
+
+## 🚀 Future Improvements
+
+- Cloud-based family task synchronisation.
+- Shared task management across multiple devices.
+- Push notifications for upcoming household reminders.
+- More Indian language support.
+- Advanced recurring task management.
+
+## ❤️ Our Vision
+
+Our vision is to make everyday household management more organised, accessible, and convenient for every Indian family.
+
+**GHAR SAARTHI – A Smarter Way to Manage Your Home! 🏡**
+
+---
+
+*Developed with ❤️ to make family life easier.*
 >>>>>>> 5dabf612c81d97289b62b26230cfbaf744cc3284
